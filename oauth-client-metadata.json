@@ -1,0 +1,8 @@
+{
+  "client_id": "https://piii2301.github.io/audiostudio-oauth/oauth-client-metadata.json",
+  "client_name": "OpenClaw Audiostudio",
+  "redirect_uris": ["http://127.0.0.1:8989/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
